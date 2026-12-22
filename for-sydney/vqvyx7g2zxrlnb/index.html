@@ -1,0 +1,65 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Collab &amp; Co. — what I need to finish</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Be+Vietnam+Pro:300,400,500,600%7CPlayfair+Display:italic&display=swap">
+<style>
+:root{--tan:#d3b48e;--rose:#d0a589;--sand:#efe3d6;--ink:#3a3a3a;--mut:#7a7068}
+*{box-sizing:border-box}body{margin:0;font-family:'Be Vietnam Pro',system-ui,sans-serif;color:var(--ink);background:#fbf8f4;line-height:1.55}
+header{background:var(--sand);padding:46px 20px 36px;text-align:center}header h1{font-weight:300;font-size:30px;margin:0 0 6px;letter-spacing:.5px}header h1 em{font-family:'Playfair Display',serif;color:var(--rose)}header p{margin:0;color:var(--mut);max-width:560px;margin:0 auto}
+main{max-width:720px;margin:0 auto;padding:28px 18px 70px}
+section{background:#fff;border:1px solid #eee3d8;border-radius:16px;padding:22px 22px 18px;margin:0 0 18px;box-shadow:0 8px 30px rgba(120,90,60,.06)}
+h2{font-size:18px;font-weight:600;margin:0 0 6px}h2 small{display:block;font-weight:400;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--rose);margin-bottom:4px}
+p{margin:0 0 12px;font-size:15px}.why{color:var(--mut)}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0 14px}td,th{border-bottom:1px solid #f0e6da;padding:8px 6px;text-align:left}th{font-weight:600;color:var(--mut);font-size:12px;letter-spacing:1px;text-transform:uppercase}code{font-family:ui-monospace,Menlo,monospace;font-size:13px;background:#f6efe7;padding:2px 6px;border-radius:6px}
+label{display:block;font-size:13px;color:var(--mut);margin:12px 0 5px}input[type=text],textarea{width:100%;padding:11px 12px;border:1px solid #e3d6c7;border-radius:9px;font:inherit;font-size:15px;background:#fff}textarea{min-height:84px}
+.pick{display:flex;flex-wrap:wrap;gap:8px}.pick label{margin:0;display:inline-flex;align-items:center;gap:6px;border:1px solid #e3d6c7;border-radius:999px;padding:8px 14px;font-size:14px;color:var(--ink);cursor:pointer;background:#fff}.pick input{accent-color:var(--rose)}
+.btn{display:block;width:100%;border:0;border-radius:999px;background:var(--tan);color:#fff;font:inherit;font-size:17px;font-weight:600;letter-spacing:1px;padding:17px;cursor:pointer;margin-top:10px}.btn:hover{background:var(--rose)}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:0 20px 40px}a{color:var(--rose)}
+.note{background:#fbf3ea;border-radius:10px;padding:10px 14px;font-size:14px;color:#6b5a4b}
+</style></head><body>
+<header><h1>Collab &amp; Co. is rebuilt. <em>Here's what I need from you.</em></h1><p>Fill in what you can and press Send at the bottom. It comes straight to me, and you can come back to this page any time.</p></header>
+<main>
+<form name="Collab &amp; Co needs" id="needs">
+<section><h2><small>1 · Most important</small>Point collabandco.com at the new site</h2>
+<p class="why">The site is live now at <a href="https://collabandco.freebyrd.pro/">collabandco.freebyrd.pro</a>. Your domain still points at the old platform, which is gone. Log in to GoDaddy, open <strong>My Products → collabandco.com → DNS</strong>, and make it look like this:</p>
+<table><tr><th>Type</th><th>Name</th><th>Value</th></tr>
+<tr><td>A</td><td>@</td><td><code>185.199.108.153</code></td></tr><tr><td>A</td><td>@</td><td><code>185.199.109.153</code></td></tr><tr><td>A</td><td>@</td><td><code>185.199.110.153</code></td></tr><tr><td>A</td><td>@</td><td><code>185.199.111.153</code></td></tr>
+<tr><td>CNAME</td><td>www</td><td><code>freebyrd26.github.io</code></td></tr></table>
+<p class="why">Delete the old A record that points to <code>34.202.63.170</code>. Edit the existing <code>www</code> record instead of adding a second one. Leave anything about email alone. Or add me as a delegate in GoDaddy (Account Settings → Delegate Access, cameron@freebyrd.pro) and I'll do it in five minutes.</p>
+<div class="pick"><label><input type="radio" name="DNS" value="Done, records are in"> Done, records are in</label><label><input type="radio" name="DNS" value="Please do it for me (delegate access added)"> Please do it for me, I added you in GoDaddy</label><label><input type="radio" name="DNS" value="I need help"> I need help</label></div>
+<label>Anything you're stuck on?</label><input type="text" name="DNS note"></section>
+
+<section><h2><small>2 · Booking</small>How do people book a call with you?</h2>
+<p class="why">The booking calendar on the old site had already stopped working ("Booking does not exist"). For now the Book-your-consultation page has a short request form that emails you, and the visitor lands on your thank-you page. If you use a booking tool, I'll drop it in instead.</p>
+<div class="pick"><label><input type="radio" name="Booking" value="Keep the request form"> Keep the request form</label><label><input type="radio" name="Booking" value="Use my booking link"> Use my booking link</label></div>
+<label>Your booking link (Calendly, Acuity, Google, anything)</label><input type="text" name="Booking link" placeholder="https://"></section>
+
+<section><h2><small>3 · Leads</small>Where should form submissions go?</h2>
+<p class="why">Right now every form on the site emails <strong>sydney@collabandco.co</strong>. If you'd rather use another address, or add a second one, tell me here.</p>
+<label>Email address(es) for leads</label><input type="text" name="Lead email" placeholder="sydney@collabandco.co"></section>
+
+<section><h2><small>4 · Words</small>A few lines are dated</h2>
+<p class="why">I kept the page exactly as it was, including these. Tell me what they should say now, or leave them blank to keep them.</p>
+<label>"It's 2025 y'all! What a wonderful time to get the help you need with your marketing!" (top of the booking page; the phone version says 2024)</label><input type="text" name="Booking headline">
+<label>"Lets get you set up for success in 2024!" (above the last Book a discovery call button)</label><input type="text" name="Success line">
+<label>The graphic that says "New client special available through 2023"</label>
+<div class="pick"><label><input type="radio" name="Special graphic" value="Keep it"> Keep it</label><label><input type="radio" name="Special graphic" value="Remove it"> Remove it</label><label><input type="radio" name="Special graphic" value="I'll send a new one"> I'll send a new one</label></div></section>
+
+<section><h2><small>5 · Your other sites</small>Collab &amp; Co. (older site) and The Dog Nerd</h2>
+<p class="why">Both were inactive on the old platform, so I didn't rebuild them. Say the word if you want either back.</p>
+<div class="pick"><label><input type="checkbox" name="Older sites" value="Bring back the older Collab & Co. site"> Bring back the older Collab &amp; Co. site</label><label><input type="checkbox" name="Older sites" value="Bring back The Dog Nerd"> Bring back The Dog Nerd</label><label><input type="checkbox" name="Older sites" value="Neither, let them go"> Neither, let them go</label></div></section>
+
+<section><h2><small>6 · Editing</small>Want to edit this site yourself?</h2>
+<p class="why">Bremen has a Site Manager where you click anything on the page to change it, add sections and photos, and publish. I can set up the same for Collab &amp; Co.</p>
+<div class="pick"><label><input type="radio" name="Site Manager" value="Yes, set it up"> Yes, set it up</label><label><input type="radio" name="Site Manager" value="No, I'll send changes to Cam"> No, I'll just send you changes</label></div></section>
+
+<section><h2><small>7 · Anything else</small>What else should I know?</h2>
+<textarea name="Anything else" placeholder="Photos to swap, a new service, a typo you spotted..."></textarea>
+<label>Your name</label><input type="text" name="Name" value="Sydney Baldwin">
+<label>Your email</label><input type="text" name="Email" value="sydney@collabandco.co">
+<button class="btn" type="submit">Send to Cam</button>
+<p class="note" style="margin-top:12px">After you press Send you'll see a thank-you note here. Text me if you'd rather talk any of this through.</p></section>
+</form>
+</main>
+<footer>Cam Bannister · FreeByrd · cameron@freebyrd.pro</footer>
+<script src="/js/site-config.js"></script><script src="/js/fb-forms.js"></script>
+</body></html>
